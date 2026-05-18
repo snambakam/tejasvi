@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "src/directory/server/dird",
+    "src/identity/server/idmd",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"

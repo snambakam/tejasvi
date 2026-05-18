@@ -1,0 +1,8 @@
+[package]
+name = "dird"
+version = "0.1.0"
+edition.workspace = true
+
+[[bin]]
+name = "dird"
+path = "main.rs"

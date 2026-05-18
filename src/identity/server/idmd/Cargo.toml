@@ -1,0 +1,8 @@
+[package]
+name = "idmd"
+version = "0.1.0"
+edition.workspace = true
+
+[[bin]]
+name = "idmd"
+path = "main.rs"
